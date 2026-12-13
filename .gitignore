@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Локальные настройки
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Отчёты из примеров
+/result.json
+/restored.json
+/reports/
